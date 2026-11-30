@@ -1,0 +1,187 @@
+/* 前提の装飾 */
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+h2 {
+  font-size: 34px;
+}
+
+p {
+  font-size: 18px;
+}
+
+/* ヘッダーの装飾 */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 200px;
+}
+
+nav {
+  font-size: 34px;
+}
+
+#nav-pc ul {
+  display: flex;
+}
+
+#nav-pc li {
+  list-style: none;
+}
+
+#logo {
+  text-decoration: none;
+  margin-left: 20px;
+  color: #0d0d0d;
+  border: 2px solid #000000;
+  height: 40px;
+}
+
+#logo h1 {
+  margin: 3px 15px 0 15px;
+}
+
+#nav-pc a {
+  text-decoration: none;
+  margin-left: 20px;
+  color: #0d0d0d;
+}
+
+/* FVの装飾 */
+#main-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* aboutの装飾 */
+#about {
+  margin-top: 70px;
+}
+
+#about h2 {
+  text-align: center;
+}
+
+#about img {
+  width: 280px;
+  height: 280px;
+  border-radius: 100%;
+}
+
+#about-column {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  justify-content: center;
+}
+
+#about-column02 {
+  margin-left: 120px;
+}
+
+#about-name {
+  font-size: 24px;
+}
+
+/* Worksの装飾 */
+#works {
+  margin-top: 70px;
+}
+
+#works h2 {
+  text-align: center;
+}
+
+#works-columnbox {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.works-column {
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.works-column img {
+  width: 100%;
+}
+
+.works-column p {
+  margin-top: 20px;
+}
+
+footer {
+  margin-top: 70px;
+  text-align: center;
+}
+
+/* ==========================
+  スマートフォン用
+========================== */
+@media screen and (max-width: 767px) {
+
+  header {
+    margin: 0;
+    padding: 12px 16px;
+  }
+
+  #logo {
+    margin-left: 0;
+    height: auto;
+  }
+
+  #logo h1 {
+    font-size: 24px;
+    margin: 3px 10px;
+  }
+
+  #nav-pc ul {
+    margin: 0;
+    padding: 0;
+    gap: 16px;
+  }
+
+  #nav-pc a {
+    margin-left: 0;
+    font-size: 16px;
+  }
+
+  /* About */
+  #about-column {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  #about-column02 {
+    margin-left: 0;
+    padding: 0 20px;
+  }
+
+  /* works */
+  #works-columnbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 0 10px;
+  }
+
+  #works-columnbox p {
+  text-align: center;
+  }
+
+  .works-column {
+    width: 100%;
+  }
+
+  .works-column img {
+    width: 100%;
+    height: auto;
+  }
+}
